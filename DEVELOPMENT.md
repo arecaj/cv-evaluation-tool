@@ -34,7 +34,8 @@ und Claude Code zur Selbstkritik aufgefordert.
 | --- | --- |
 | Anonymisierungs-Testfälle (bereits anonym, Einzelname, langer Name, Name im Fließtext) | Edge Cases, die regelbasierte Anonymisierung brechen können |
 | PDF-Normalisierung (NFKC, Silbentrennung, Anführungszeichen; leerer Text ⇒ failed: no_text) bereits bei Schritt 1 (Einlesen) | Models sollen bereits mit normalisiertem Text arbeiten, spätere Normalisierungs-Schritte entfallen |
-| (...) | (...) |
+| Profilzitate bei der Extraktion prüfen. | er Bewerter sieht nur das Profil. Seine Zitate stammen also aus den Profil-Zitaten. Haiku nutzt standardmäßig effort: medium |
+| Fehlgeschlagene Kandidaten tauchen auch im Report auf und werden nicht stillschweigend ausgelassen. Pro Schritt wird eine Datei angelegt. | Verbessert die Transparenz und Nachvollziehbarkeit
 
 ## 3. Wo AI gut funktioniert hat / wo ich korrigiert habe
 
