@@ -1,0 +1,25 @@
+Lukas Hartmann
+lukas.hartmann@example.org | 0176 4445566 | Bremen
+
+Profil
+Senior Data Engineer mit sieben Jahren Erfahrung, seit zwei Jahren verantwortlich für LLM-Features im Produkt.
+
+Berufserfahrung
+
+2020 - heute: Senior Data Engineer, Weserkontor Cloud (fiktiv)
+- Verantwortung für die Architektur der Datenplattform auf GCP (BigQuery, Cloud Run, Docker)
+- LLM-basierte Zusammenfassung von Kundentickets entwickelt und in Produktion gebracht
+- Monitoring für Modellqualität und Kosten mit eigenen Dashboards aufgebaut
+- Technische Leitung eines Teams aus drei Data Engineers
+
+2017 - 2020: Data Engineer, Nordsee Analytics (fiktiv)
+- ETL-Pipelines in Python und Airflow entwickelt
+
+Ausbildung
+Master of Science Data Science, Universität Bremen
+
+Kenntnisse
+Python, Airflow, BigQuery, Docker, GCP, Terraform, SQL, LangChain
+
+Sprachen
+Deutsch (Muttersprache), Englisch (fließend)

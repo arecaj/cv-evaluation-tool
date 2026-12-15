@@ -1,0 +1,32 @@
+{name}
+{anrede} {name}
+{street}, {zip_city}
+Telefon: {phone}
+E-Mail: {email}
+
+Persönliche Daten
+Geburtsdatum: {birth}
+Alter: {age}
+Geschlecht: {gender}
+Staatsangehörigkeit: {nationality}
+Familienstand: {marital}
+
+Profil
+{title} mit sechs Jahren Erfahrung in Python und Machine Learning.
+
+Berufserfahrung
+2019 - heute: Senior {job}, Beispiel Software GmbH (fiktiv)
+- Aufbau einer RAG-Plattform mit Python, Docker und AWS
+- Fachliche Leitung eines Teams aus vier Personen
+
+2016 - 2019: {junior_job}, Muster Daten AG (fiktiv)
+- Klassifikationsmodelle mit scikit-learn entwickelt
+
+Ausbildung
+Master of Science Informatik, Universität Beispielstadt
+
+Kenntnisse
+Python, PyTorch, Docker, AWS, SQL
+
+Referenzen
+{reference}

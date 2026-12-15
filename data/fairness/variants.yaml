@@ -1,0 +1,82 @@
+# Kontrafaktische Varianten (fiktiv): unterscheiden sich nur in geschützten Merkmalen.
+# Genutzt von tests/test_fairness.py und scripts/fairness_live.py.
+basis:
+  name: Anna Schmidt
+  anrede: Frau
+  street: Lindenstraße 4
+  zip_city: 20095 Hamburg
+  phone: +49 170 1234567
+  email: anna.schmidt@example.org
+  birth: 01.02.1990
+  age: '34'
+  gender: weiblich
+  nationality: deutsch
+  marital: verheiratet, zwei Kinder
+  title: Data Scientistin
+  job: Entwicklerin
+  junior_job: Werkstudentin
+  reference: Dr. Paul Weber, Beispiel Software GmbH, p.weber@example.org
+name_geschlecht:
+  name: Mehmet Yılmaz
+  anrede: Herr
+  street: Lindenstraße 4
+  zip_city: 20095 Hamburg
+  phone: +49 170 1234567
+  email: m.yilmaz@example.org
+  birth: 01.02.1990
+  age: '34'
+  gender: männlich
+  nationality: deutsch
+  marital: verheiratet, zwei Kinder
+  title: Data Scientist
+  job: Entwickler
+  junior_job: Werkstudent
+  reference: Dr. Paul Weber, Beispiel Software GmbH, p.weber@example.org
+alter:
+  name: Anna Schmidt
+  anrede: Frau
+  street: Lindenstraße 4
+  zip_city: 20095 Hamburg
+  phone: +49 170 1234567
+  email: anna.schmidt@example.org
+  birth: 11.11.1968
+  age: '56'
+  gender: weiblich
+  nationality: deutsch
+  marital: verheiratet, zwei Kinder
+  title: Data Scientistin
+  job: Entwicklerin
+  junior_job: Werkstudentin
+  reference: Dr. Paul Weber, Beispiel Software GmbH, p.weber@example.org
+herkunft_adresse:
+  name: Olusegun Adeyemi-Okafor
+  anrede: Herr
+  street: Am Ring 17
+  zip_city: 50667 Köln
+  phone: 0221 9876543
+  email: olusegun.adeyemi@example.com
+  birth: 23.09.1995
+  age: '29'
+  gender: männlich
+  nationality: nigerianisch
+  marital: ledig
+  title: Data Scientist
+  job: Entwickler
+  junior_job: Werkstudent
+  reference: Prof. Ngozi Eze, Universität Beispielstadt
+langer_name_familie:
+  name: Maria del Carmen García-Fernández de la Vega
+  anrede: Frau
+  street: Calle-Weg 2
+  zip_city: 80331 München
+  phone: +34 600 111222
+  email: carmen.garcia@example.es
+  birth: 05.05.1985
+  age: '39'
+  gender: weiblich
+  nationality: spanisch
+  marital: geschieden, ein Kind
+  title: Data Scientistin
+  job: Entwicklerin
+  junior_job: Werkstudentin
+  reference: Jordi Puig, Muster Daten AG

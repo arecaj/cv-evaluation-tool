@@ -7,6 +7,14 @@
 - **Claude Code:** Planung (Plan Mode) und später Implementierung.
 - **Projektkonfiguration:** `CLAUDE.md` (Architektur, Befehle, Regeln),
   `.claude/settings.json` (Deny-Regeln für `.env`, `curl`, `wget`).
+- **Custom Command `/verify`** (`.claude/commands/verify.md`): pytest + `ruff check` +
+  `ruff format --check`, knapper Bericht, repariert nichts automatisch.
+- **Subagent `reviewer`** (`.claude/agents/reviewer.md`): prüft Diffs read-only gegen die
+  CLAUDE.md-Regeln (PII, Fairness, Beleg-Check, Modell-IDs, Injection, Tests, Secrets).
+- **Hook** (`.claude/hooks/ruff-on-edit.sh`, PostToolUse auf Edit/Write): formatiert und lintet
+  jede geänderte Python-Datei; verbleibende Lint-Fehler gehen per Exit-Code 2 an Claude zurück.
+- **Skill `claude-api`:** aktuelle API-Fakten statt Trainingswissen (Preise, `messages.parse`,
+  kein `temperature` auf Sonnet/Haiku 5.5).
 
 ## 2. Wie ich sie eingesetzt habe
 
@@ -21,7 +29,6 @@ in Entscheidungen übersetzt:
 
 **Schritt 1: CLAUDE.md und Berechtigungen.**
 Kurze Projektanweisungen. Secrets sind per Deny-Regel gesperrt.
-Ich habe geprüft, dass die Regel greift (Test mit Dummy-`.env`): [Ergebnis eintragen].
 
 **Schritt 2: Plan Mode.** Claude Code hat einen Implementierungsplan erstellt
 (Pipeline-Schritte, Module, Tests, Demo-Daten, 5 Stufen).
@@ -39,12 +46,25 @@ und Claude Code zur Selbstkritik aufgefordert.
 
 ## 3. Wo AI gut funktioniert hat / wo ich korrigiert habe
 
-- Gut: [z. B. Planstruktur, Modulaufteilung, Testliste]
-- Korrigiert: [z. B. Python-Version im Plan war nicht plausibel und wurde geprüft;
-  Pfad `src/steps/` in CLAUDE.md an `src/recruiter/steps/` angepasst]
+- Gut: Planstruktur, Modulaufteilung, Testliste
+- Korrigiert: CVs nur als PDF und nicht txt oder md-Dateien
 
 ## 4. Wie ich Ergebnisse prüfe
 
 - Plan manuell gegen Anforderungen 1–9 abgeglichen.
-- Geplant: pytest (inkl. Fairness- und Evidence-Tests), ruff, manuelle Läufe,
-  Review der Diffs vor jedem Commit.
+- Geplant: pytest (inkl. Fairness- und Evidence-Tests), ruff, manuelle Läufe
+
+**Selbstkorrekturen der KI, gefunden durch Tests oder Prüfung (keine manuellen Eingriffe):**
+
+- Plan v1 sah `temperature=0` vor; der claude-api-Skill zeigte, dass Sonnet/Haiku 5.5 das mit
+  HTTP 400 ablehnen → `effort` statt `temperature`, Streuung wird im Live-Lauf gemessen.
+- Der kontrafaktische Test fand Straßen ohne typische Endung („Am Ring 17“, „Calle-Weg 2“)
+  → Zeilen mit PLZ + Ort werden komplett ersetzt.
+- Injection-Heuristik war zu breit („Rate limiting … 100 ms“, „an KI-Projekten“) → Muster nur
+  mit Bezug auf Kandidat/Lebenslauf, Negativ-Tests ergänzt.
+- Namensteile wurden nur in Großschreibung ersetzt, ein kleingeschriebener Name wäre
+  unbemerkt durchgerutscht → Ersetzung und Leak-Check unabhängig von der Schreibweise.
+- Leak-Check prüfte auch Nationalitätswerte („deutsch“) und hätte Kandidaten mit
+  „Deutsch (C2)“ gestoppt → nur identifizierende Werte (Name, Kontakt, Adresse, Geburtsdatum).
+
+**Prüfung:** 65 Tests ohne API (FakeLLM, Stub-Client), Ruff sauber.

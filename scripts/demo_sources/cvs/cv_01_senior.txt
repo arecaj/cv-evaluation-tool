@@ -1,0 +1,42 @@
+Dr. Katharina Wolff
+Lerchenweg 12, 22303 Hamburg
+Telefon: +49 170 5551234
+E-Mail: k.wolff@example.org
+LinkedIn: linkedin.com/in/katharina-wolff-example
+
+Persönliche Daten
+Geburtsdatum: 14.03.1984
+Familienstand: verheiratet, zwei Kinder
+Staatsangehörigkeit: deutsch
+
+Kurzprofil
+Machine-Learning-Ingenieurin mit neun Jahren Erfahrung, davon vier Jahre mit LLM-Anwendungen im Produktivbetrieb.
+
+Berufserfahrung
+
+2021 - heute: Lead AI Engineer, Hafenblick Software AG (fiktiv)
+- Architektur und Aufbau einer RAG-Plattform für Vertragsanalyse mit 40 Kundensystemen im Produktivbetrieb
+- Fachliche Führung eines Teams aus fünf Engineers, Mentoring von zwei Junior-Entwicklerinnen
+- Evaluationspipeline mit 1.200 annotierten Testfällen aufgebaut, Fehlerrate um 35 Prozent gesenkt
+- Betrieb auf AWS mit Docker, ECS und Terraform, CI/CD mit GitHub Actions
+
+2017 - 2021: Data Scientist, Elbdaten GmbH (fiktiv)
+- Klassifikationsmodelle in Python (scikit-learn, PyTorch) für Schadensmeldungen entwickelt
+- Modelle als Docker-Services in Produktion gebracht und überwacht
+- Anforderungen mit Fachabteilungen erhoben und Ergebnisse vor der Geschäftsführung präsentiert
+
+2015 - 2017: Wissenschaftliche Mitarbeiterin, Universität Hamburg
+- Promotion im Bereich Natural Language Processing
+
+Ausbildung
+Promotion (Dr. rer. nat.) Informatik, Universität Hamburg
+Master of Science Informatik, TU Berlin
+
+Kenntnisse
+Python, PyTorch, scikit-learn, LangChain, pgvector, Elasticsearch, Docker, Terraform, AWS, SQL
+
+Sprachen
+Deutsch (Muttersprache), Englisch (verhandlungssicher)
+
+Referenzen
+Prof. Dr. Martin Albers, Universität Hamburg, m.albers@example.org

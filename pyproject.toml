@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recruiter"
+version = "0.1.0"
+description = "HR Recruiting Assistant: nachvollziehbares CV-Screening als Pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.70",
+    "pydantic>=2.8",
+    "pypdf>=5.0",
+    "typer>=0.12",
+    "rich>=13.7",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6", "fpdf2>=2.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Typer-Idiom: Optionen als Default-Argumente
+extend-immutable-calls = ["typer.Option", "typer.Argument"]

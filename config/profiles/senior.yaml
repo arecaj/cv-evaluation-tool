@@ -1,0 +1,20 @@
+name: senior
+description: Senior-Rolle – Tiefe, Architektur und Ownership zählen am meisten.
+expected_years: "5+ Jahre Berufserfahrung in vergleichbarer Rolle"
+# Dimensionsgewichte (werden im Code auf 1.0 normalisiert und gleichmäßig auf ihre Kriterien verteilt)
+dimensions:
+  fachliche_tiefe:
+    weight: 0.30
+    description: Tiefe in den geforderten Kerntechnologien, nachweisbar durch konkrete Arbeit.
+  architektur_und_systemdesign:
+    weight: 0.25
+    description: Entwurf und Betrieb größerer Systeme, technische Entscheidungen mit Trade-offs.
+  ownership_und_wirkung:
+    weight: 0.25
+    description: Verantwortung für Ergebnisse, Leitung von Projekten, Mentoring.
+  zusammenarbeit:
+    weight: 0.10
+    description: Zusammenarbeit mit Fachbereichen und anderen Teams, Kommunikation.
+  lernfaehigkeit:
+    weight: 0.10
+    description: Einarbeitung in neue Themen, Weiterbildung.

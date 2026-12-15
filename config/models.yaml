@@ -1,0 +1,29 @@
+# Einzige Stelle für Modell-IDs und Preise. Der Code liest nur Rollen.
+# Preise in USD pro 1 Mio. Tokens (Anthropic-API, Stand 2026-11, prüfen vor Abgabe).
+roles:
+  extract:      # Profil extrahieren: einfache, gut strukturierte Extraktion -> günstigstes Modell
+    model: claude-haiku-5-5
+    effort: low
+    max_tokens: 8000
+  rubric:       # Rubrik aus Stellenbeschreibung ableiten: einmal pro Run, Urteilsvermögen nötig
+    model: claude-sonnet-5-5
+    effort: medium
+    max_tokens: 8000
+  evaluate:     # Bewertung pro Kriterium mit Belegen: Kern der Entscheidung
+    model: claude-sonnet-5-5
+    effort: medium
+    max_tokens: 12000
+  questions:    # Interviewfragen: kreativ, aber eng an Bewertung gebunden
+    model: claude-sonnet-5-5
+    effort: low
+    max_tokens: 6000
+  audit:        # optionaler Zweitmeinungs-Lauf (ausgescoped, siehe README)
+    model: claude-opus-5-5
+    effort: medium
+    max_tokens: 12000
+
+prices_per_mtok:
+  claude-haiku-5-5:  {input: 0.10, output: 0.50, cache_read: 0.01}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_read: 0.10}
+  claude-sonnet-5:   {input: 2.00, output: 10.00, cache_read: 0.20}
+  claude-opus-5-5:   {input: 4.00, output: 20.00, cache_read: 0.20}

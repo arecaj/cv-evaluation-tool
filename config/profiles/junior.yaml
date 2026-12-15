@@ -1,0 +1,16 @@
+name: junior
+description: Junior-Rolle – Grundlagen, Lernfähigkeit und Potenzial zählen mehr als Jahre.
+expected_years: "0–2 Jahre Berufserfahrung; Praktika, Abschlussarbeit und eigene Projekte zählen"
+dimensions:
+  grundlagen:
+    weight: 0.30
+    description: Solide Grundlagen in den geforderten Technologien, auch aus Studium und Projekten.
+  lernfaehigkeit_und_potenzial:
+    weight: 0.30
+    description: Schnelle Einarbeitung, eigene Projekte, Neugier, steile Lernkurve.
+  praktische_erfahrung:
+    weight: 0.20
+    description: Erste praktische Anwendung (Praktikum, Werkstudium, Projekte).
+  zusammenarbeit:
+    weight: 0.20
+    description: Teamarbeit, Kommunikation, Feedback annehmen.

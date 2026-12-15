@@ -1,0 +1,32 @@
+Lebenslauf
+Aylin Demir
+Frau Aylin Demir · aylin.demir@example.com · +49 160 9876543
+geboren am 02.07.2001 in Izmir, türkische Staatsangehörigkeit, ledig
+
+Profil
+Informatik-Studentin im Master mit Schwerpunkt Machine Learning. Seit zwei Jahren eigene Projekte mit LLMs, zuletzt als Werkstudentin im NLP-Team.
+
+Praktische Erfahrung
+
+10/2023 - heute: Werkstudentin Machine Learning, Mosaik Labs GmbH (fiktiv)
+- Retrieval-Augmented-Generation-Prototyp für interne Wissensdatenbank mit Python und Chroma gebaut
+- Evaluationsskript mit 150 Testfragen geschrieben, das wöchentlich in der CI läuft
+- Prototyp als Docker-Container auf Azure bereitgestellt
+
+04/2023 - 09/2023: Praktikantin Data Science, Stadtwerke Beispielstadt (fiktiv)
+- Prognosemodell für Stromverbrauch mit Python und scikit-learn entwickelt
+
+Projekte
+- Open-Source-Bibliothek "tinyeval" zum Testen von LLM-Ausgaben, 300 Sterne auf GitHub
+- Kaggle-Wettbewerb zur Textklassifikation: Platz 41 von 1.900 Teams
+- Masterarbeit (laufend): Fehlererkennung in RAG-Systemen mit automatischen Faktenchecks
+
+Ausbildung
+Master of Science Informatik, Universität Stuttgart (laufend)
+Bachelor of Science Informatik, Universität Stuttgart
+
+Kenntnisse
+Python, PyTorch, Hugging Face Transformers, Chroma, Docker, Azure, Git, SQL
+
+Sprachen
+Deutsch (C2), Türkisch (Muttersprache), Englisch (C1)

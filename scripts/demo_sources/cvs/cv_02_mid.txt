@@ -1,0 +1,31 @@
+Jonas Becker
+
+jonas.becker@example.net · 0151 22233344 · Kassel
+
+Profil
+
+Backend-Entwickler mit vier Jahren Erfahrung in Python, seit einem Jahr mit Schwerpunkt auf LLM-Integration.
+
+Berufserfahrung
+
+Software Engineer, Fuldatal IT Services (fiktiv) – 2022 bis heute
+- REST-APIs mit FastAPI und PostgreSQL entwickelt und betrieben
+- Chatbot für den internen Support mit der OpenAI-API und einer einfachen Dokumentensuche umgesetzt
+- Deployment der Services mit Docker und Kubernetes auf GCP
+- Code-Reviews und Pair Programming im Team aus sechs Entwicklern
+
+Junior Developer, Werkstatt Digital (fiktiv) – 2020 bis 2022
+- Datenimporte und Auswertungen in Python und pandas automatisiert
+- Unit-Tests mit pytest eingeführt, Testabdeckung von 20 auf 70 Prozent erhöht
+
+Ausbildung
+
+Bachelor of Science Wirtschaftsinformatik, Universität Kassel
+
+Kenntnisse
+
+Python, FastAPI, pandas, PostgreSQL, Docker, Kubernetes, GCP, Git
+
+Sprachen
+
+Deutsch (Muttersprache), Englisch (fließend)
